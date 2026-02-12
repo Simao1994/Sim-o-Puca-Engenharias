@@ -1,0 +1,7 @@
+{
+  "name": "Amazing Corporation",
+  "description": "A comprehensive ERP system for Amazing Corporation, specializing in transport logistics, HR, finance, and maintenance management with a deep blue and vibrant yellow aesthetic.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
